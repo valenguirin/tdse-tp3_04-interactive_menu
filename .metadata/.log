@@ -1,0 +1,30 @@
+!SESSION 2025-10-15 20:00:12.027 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=es_AR
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -data C:\Users\valen\OneDrive - fi.uba.ar\Escritorio\FIUBA\2025\2C\EMBEBIDOS\tp3\tdse_workspace_tp3
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2025-10-15 20:00:25.406
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2025-10-15 20:00:25.410
+!MESSAGE Log4j2 initialized with config file C:\Users\valen\OneDrive - fi.uba.ar\Escritorio\FIUBA\2025\2C\EMBEBIDOS\tp3\tdse_workspace_tp3\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2025-10-15 20:00:41.531
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-10-15 20:04:40.475
+!MESSAGE Indexed 'tp3' (18 sources, 79 headers) in 7 sec: 4,139 declarations; 17,927 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.0091%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-10-15 21:39:52.222
+!MESSAGE Indexed 'tp3' (18 sources, 79 headers) in 3.58 sec: 4,139 declarations; 17,927 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.0091%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-10-29 19:53:31.915
+!MESSAGE Indexed 'tdse-tp3_04-interactive_menu' (18 sources, 79 headers) in 3.83 sec: 4,139 declarations; 17,927 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.0091%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-10-29 20:03:24.784
+!MESSAGE Indexed 'tdse-tp3_02-code_integration' (22 sources, 92 headers) in 3.84 sec: 7,264 declarations; 29,567 references; 10 unresolved inclusions; 740 syntax errors; 964 unresolved names (2.6%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-10-29 20:05:35.587
+!MESSAGE Indexed 'tdse-tp3_04-interactive_menu' (24 sources, 95 headers) in 3.2 sec: 7,351 declarations; 30,277 references; 10 unresolved inclusions; 740 syntax errors; 993 unresolved names (2.6%)

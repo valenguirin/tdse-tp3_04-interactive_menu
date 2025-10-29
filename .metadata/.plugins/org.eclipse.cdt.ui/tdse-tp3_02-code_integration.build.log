@@ -1,0 +1,64 @@
+20:03:44 **** Build of configuration Debug for project tdse-tp3_02-code_integration ****
+make -j8 all 
+make: TMPDIR value C:\Users\Public\Documents\Wondershare\CreatorTemp: No such file or directory
+arm-none-eabi-gcc "../app/src/app.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../app/inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"app/src/app.d" -MT"app/src/app.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "app/src/app.o"
+arm-none-eabi-gcc "../app/src/display.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../app/inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"app/src/display.d" -MT"app/src/display.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "app/src/display.o"
+arm-none-eabi-gcc "../app/src/logger.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../app/inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"app/src/logger.d" -MT"app/src/logger.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "app/src/logger.o"
+arm-none-eabi-gcc "../app/src/systick.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../app/inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"app/src/systick.d" -MT"app/src/systick.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "app/src/systick.o"
+arm-none-eabi-gcc "../app/src/task_test.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../app/inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"app/src/task_test.d" -MT"app/src/task_test.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "app/src/task_test.o"
+arm-none-eabi-gcc "../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../app/inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.d" -MT"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o"
+arm-none-eabi-gcc "../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../app/inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.d" -MT"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o"
+arm-none-eabi-gcc "../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../app/inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.d" -MT"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.o"
+../app/src/display.c:94:1: error: unknown type name 'DigitalOut'
+   94 | DigitalOut displayD4( D4 );
+      | ^~~~~~~~~~
+../app/src/display.c:94:1: warning: parameter names (without types) in function declaration
+../app/src/display.c:95:1: error: unknown type name 'DigitalOut'
+   95 | DigitalOut displayD5( D5 );
+      | ^~~~~~~~~~
+../app/src/display.c:95:1: warning: parameter names (without types) in function declaration
+../app/src/display.c:96:1: error: unknown type name 'DigitalOut'
+   96 | DigitalOut displayD6( D6 );
+      | ^~~~~~~~~~
+../app/src/display.c:96:1: warning: parameter names (without types) in function declaration
+../app/src/display.c:97:1: error: unknown type name 'DigitalOut'
+   97 | DigitalOut displayD7( D7 );
+      | ^~~~~~~~~~
+../app/src/display.c:97:1: warning: parameter names (without types) in function declaration
+../app/src/display.c:98:1: error: unknown type name 'DigitalOut'
+   98 | DigitalOut displayRs( D8 );
+      | ^~~~~~~~~~
+../app/src/display.c:98:1: warning: parameter names (without types) in function declaration
+../app/src/display.c:99:1: error: unknown type name 'DigitalOut'
+   99 | DigitalOut displayEn( D9 );
+      | ^~~~~~~~~~
+../app/src/display.c:99:1: warning: parameter names (without types) in function declaration
+../app/src/display.c: In function 'displayInit':
+../app/src/display.c:119:5: warning: implicit declaration of function 'delay' [-Wimplicit-function-declaration]
+  119 |     delay( 50 );
+      |     ^~~~~
+../app/src/display.c: In function 'displayPinWrite':
+../app/src/display.c:267:48: error: lvalue required as left operand of assignment
+  267 |                 case DISPLAY_PIN_D4: displayD4 = value;   break;
+      |                                                ^
+../app/src/display.c:268:48: error: lvalue required as left operand of assignment
+  268 |                 case DISPLAY_PIN_D5: displayD5 = value;   break;
+      |                                                ^
+../app/src/display.c:269:48: error: lvalue required as left operand of assignment
+  269 |                 case DISPLAY_PIN_D6: displayD6 = value;   break;
+      |                                                ^
+../app/src/display.c:270:48: error: lvalue required as left operand of assignment
+  270 |                 case DISPLAY_PIN_D7: displayD7 = value;   break;
+      |                                                ^
+../app/src/display.c:271:48: error: lvalue required as left operand of assignment
+  271 |                 case DISPLAY_PIN_RS: displayRs = value;   break;
+      |                                                ^
+../app/src/display.c:272:48: error: lvalue required as left operand of assignment
+  272 |                 case DISPLAY_PIN_EN: displayEn = value;   break;
+      |                                                ^
+make: *** [app/src/subdir.mk:31: app/src/display.o] Error 1
+make: *** Waiting for unfinished jobs....
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+
+20:03:48 Build Failed. 14 errors, 7 warnings. (took 4s.55ms)
+
